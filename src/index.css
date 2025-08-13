@@ -1,0 +1,155 @@
+/* src/index.css */
+
+/* Global styles and variables */
+:root {
+  --primary-color: #4f46e5;
+  --primary-hover-color: #4338ca;
+  --secondary-color: #6366f1;
+  --background-color: #f3f4f6;
+  --card-background-color: #ffffff;
+  --text-color: #1f2937;
+  --secondary-text-color: #4b5563;
+  --border-color: #e5e7eb;
+  --shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: var(--background-color);
+  color: var(--text-color);
+}
+
+/* Page Layout */
+.app-container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.main-content {
+  flex-grow: 1;
+  padding: 1.5rem;
+  margin: 0 auto;
+  width: 100%;
+  max-width: 1280px;
+}
+
+/* Navbar */
+.navbar {
+  background-color: var(--primary-color);
+  padding: 1rem;
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  box-shadow: var(--shadow);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.navbar-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  max-width: 1280px;
+  margin: 0 auto;
+}
+
+.navbar-title {
+  color: #fff;
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+.navbar-links {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.navbar-button {
+  background: none;
+  border: none;
+  color: #fff;
+  font-weight: 500;
+  font-size: 1.125rem;
+  padding: 0.5rem 0.75rem;
+  border-radius: 0.75rem;
+  transition: background-color 0.2s ease-in-out;
+  cursor: pointer;
+}
+
+.navbar-button:hover {
+  background-color: var(--primary-hover-color);
+}
+
+.navbar-button.active {
+  background-color: var(--primary-hover-color);
+}
+
+.sign-out-button {
+  background-color: #ef4444;
+  color: #fff;
+  font-weight: 700;
+  padding: 0.5rem 1.5rem;
+  border-radius: 0.75rem;
+  transition: all 0.3s ease-in-out;
+  transform: scale(1);
+  box-shadow: var(--shadow);
+}
+
+.sign-out-button:hover {
+  background-color: #dc2626;
+  transform: scale(1.05);
+}
+
+/* General button styles */
+.btn-primary {
+  background-color: var(--primary-color);
+  color: #fff;
+  font-weight: 700;
+  padding: 0.75rem 1.5rem;
+  border-radius: 0.75rem;
+  transition: all 0.3s ease-in-out;
+  transform: scale(1);
+  box-shadow: var(--shadow);
+}
+
+.btn-primary:hover {
+  background-color: var(--primary-hover-color);
+  transform: scale(1.05);
+}
+
+/* Loading state */
+.loading-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+}
+
+.loading-text {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: var(--secondary-text-color);
+}
+
+/* Card/Panel styles */
+.card {
+  background-color: var(--card-background-color);
+  border-radius: 1rem;
+  box-shadow: var(--shadow);
+  padding: 2rem;
+}
+
+.header-text {
+  font-size: 2.25rem;
+  font-weight: 800;
+  color: var(--text-color);
+}
